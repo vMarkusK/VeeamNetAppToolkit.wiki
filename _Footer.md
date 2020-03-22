@@ -1,1 +1,1 @@
-my cloud-(r)evolution Copyright © 2020.
+Markus Kraus [@vMarkus_K](https://twitter.com/vMarkus_K) Copyright © 2020. | my cloud-(r)evolution  [mycloudrevolution.com](http://mycloudrevolution.com/)
