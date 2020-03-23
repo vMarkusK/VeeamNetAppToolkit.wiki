@@ -1,5 +1,5 @@
 
-[![Watch the video](https://i9.ytimg.com/vi/DqhFFcPmQQ8/mq1.jpg?sqp=CKms3_MF&rs=AOn4CLD2IhXbkhtxS79SJwjDV7THPIoERA)](https://www.youtube.com/watch?v=DqhFFcPmQQ8)
+[![Watch the video](https://img.youtube.com/vi/DqhFFcPmQQ8/hqdefault.jpg)](https://www.youtube.com/watch?v=DqhFFcPmQQ8)
 
 
 Create a new NetApp NFS Volume and add the Export as NFS Server to Veeam.
